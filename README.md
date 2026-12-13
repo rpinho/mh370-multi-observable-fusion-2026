@@ -1,5 +1,7 @@
 # MH370 Multi-Observable Bayesian Fusion & Identifiability Benchmark (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163756.svg)](https://doi.org/10.5281/zenodo.25163756)
+
 > **Policy Notice:** This archival open-science repository is under a **social embargo** (no X/social media promotion or external outreach). See [`LAUNCH_FACTS.md`](LAUNCH_FACTS.md).
 
 A pre-registered, strictly synthetic WGS84 clean-room benchmark evaluating **multi-observable Bayesian fusion and localization identifiability** along the Malaysia Airlines Flight 370 (MH370) 7th-arc corridor (`25°S–40°S`, exact WGS84 arc length `2,429.955 km`). Three independent Bayesian inference engines (**`GridExact`**, **`TemperedSMC`**, and **`RobustStudentT`**) are tested across **4,000 trials** spanning clean nominal, correlated-misspecification, 6–14σ single-observable corruption, and scrambled-observable null regimes.
@@ -128,3 +130,20 @@ PYTHONPATH=src python -m mh370_fusion.benchmark --n-per-regime 1000 --smc-partic
 ## License
 
 Released under [CC-BY-4.0](LICENSE).
+
+---
+
+## Citation
+
+```bibtex
+@software{pinho_2026_mh370_multi_observable_fusion,
+  author       = {Pinho, Ricardo},
+  title        = {{Multi-Observable Bayesian Fusion and Identifiability Benchmark for MH370 7th-Arc Localization}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25163756},
+  url          = {https://doi.org/10.5281/zenodo.25163756}
+}
+```

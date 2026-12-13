@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-multi-observable-fusion-2026
-- **Zenodo DOI:** *(pending minting)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25163756 (Concept DOI: `10.5281/zenodo.25163755`; Record: https://zenodo.org/records/25163756)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing (R1 + R2) performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R2 `VERDICT: ACCEPT` (all 3 blocking R1 CLEAN_ROOM referee items + 4 non-blocking notes resolved, `15/15` pytest passed, bit-for-bit fresh-clone reproducibility verified across all 3 engines — see `REFEREE_R1.md` and `REFEREE_R2.md`).
