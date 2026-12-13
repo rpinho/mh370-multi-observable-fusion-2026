@@ -1,0 +1,10 @@
+[project]
+name = "mh370-multi-observable-fusion"
+version = "1.0.0"
+description = "Synthetic WGS84 multi-observable Bayesian fusion and identifiability benchmark for MH370 7th-arc localization"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

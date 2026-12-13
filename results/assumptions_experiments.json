@@ -1,0 +1,97 @@
+{
+  "assumption1_independence": {
+    "rho_true": 0.8,
+    "n_trials": 500,
+    "naive_indep_hpd90_coverage": 0.93,
+    "exact_corr_hpd90_coverage": 0.9,
+    "naive_indep_mean_area_km2": 21993.3,
+    "exact_corr_mean_area_km2": 12901.9
+  },
+  "assumption2_heavy_tail_dominance": {
+    "bto_12sigma_outlier": {
+      "Gaussian_err_mean_map_km": [
+        72.04,
+        73.37
+      ],
+      "Huber_k1.5_err_mean_map_km": [
+        34.33,
+        17.99
+      ],
+      "StudentT_nu3_err_mean_map_km": [
+        30.97,
+        0.94
+      ]
+    },
+    "hydro_12sigma_outlier_spike_vs_mass": {
+      "Gaussian_err_mean_map_km": [
+        136.96,
+        134.9
+      ],
+      "Huber_k1.5_err_mean_map_km": [
+        190.19,
+        206.76
+      ],
+      "StudentT_nu3_err_mean_map_km": [
+        50.26,
+        217.23
+      ]
+    }
+  },
+  "assumption3_prior_sensitivity": {
+    "BTO+BFO+Fuel+Drift": {
+      "south_vs_north_posterior_mean_shift_km": 245.43,
+      "uniform_err_km": 0.44,
+      "south_prior_err_km": 122.82,
+      "north_prior_err_km": 122.62
+    },
+    "All_6": {
+      "south_vs_north_posterior_mean_shift_km": 2.99,
+      "uniform_err_km": 2.89,
+      "south_prior_err_km": 1.37,
+      "north_prior_err_km": 4.36
+    }
+  },
+  "assumption4_sonar_completeness_bias": {
+    "eta_true": 0.65,
+    "n_searched_zone_trials": 400,
+    "subset": "BTO+BFO+Fuel+Drift+Sonar",
+    "sweep": {
+      "eta_0.00": {
+        "hpd90_coverage": 0.9475,
+        "rmse_mean_km": 125.39,
+        "rmse_map_km": 130.39,
+        "frac_multimodal": 0.0
+      },
+      "eta_0.50": {
+        "hpd90_coverage": 0.9375,
+        "rmse_mean_km": 129.16,
+        "rmse_map_km": 141.38,
+        "frac_multimodal": 0.0
+      },
+      "eta_0.65": {
+        "hpd90_coverage": 0.9325,
+        "rmse_mean_km": 131.6,
+        "rmse_map_km": 147.75,
+        "frac_multimodal": 0.0
+      },
+      "eta_0.80": {
+        "hpd90_coverage": 0.93,
+        "rmse_mean_km": 135.55,
+        "rmse_map_km": 159.5,
+        "frac_multimodal": 0.0275
+      },
+      "eta_0.95": {
+        "hpd90_coverage": 0.9175,
+        "rmse_mean_km": 142.97,
+        "rmse_map_km": 169.91,
+        "frac_multimodal": 0.17
+      },
+      "eta_0.99": {
+        "hpd90_coverage": 0.9125,
+        "rmse_mean_km": 146.24,
+        "rmse_map_km": 170.76,
+        "frac_multimodal": 0.26
+      }
+    }
+  }
+}
